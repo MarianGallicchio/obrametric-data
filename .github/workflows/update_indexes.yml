@@ -1,0 +1,30 @@
+name: Actualizar Indices INDEC y UOCRA
+on:
+  schedule:
+    - cron: '0 12 20 * *' # Corre los días 20 de cada mes a las 12:00 UTC
+  workflow_dispatch: # Permite ejecutarlo manualmente con un botón
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Ejecutar script de consulta INDEC
+        run: |
+          npm install axios
+          node scripts/fetch_indec.js
+
+      - name: Guardar y commitear cambios
+        run: |
+          git config --global user.name 'ObraMetric CronBot'
+          git config --global user.email 'bot@obrametric.ar'
+          git add data/indices.json
+          git commit -m "Actualización automática de índices INDEC/UOCRA" || exit 0
+          git push

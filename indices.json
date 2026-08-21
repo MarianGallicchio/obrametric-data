@@ -1,0 +1,182 @@
+﻿{
+    "updated_at":  "2026-08-21T18:53:17Z",
+    "version":  1,
+    "history":  [
+                    {
+                        "period":  "2024-01",
+                        "label":  "Enero 2024",
+                        "indec_icc":  100,
+                        "camarco":  100,
+                        "materials":  100,
+                        "labor":  100,
+                        "overhead":  100,
+                        "m2_cost_reference_ars":  385000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2024-06",
+                        "label":  "Junio 2024",
+                        "indec_icc":  138.4,
+                        "camarco":  139.2,
+                        "materials":  132.1,
+                        "labor":  147.8,
+                        "overhead":  136.2,
+                        "m2_cost_reference_ars":  532000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2024-12",
+                        "label":  "Diciembre 2024",
+                        "indec_icc":  168.2,
+                        "camarco":  169.5,
+                        "materials":  158.4,
+                        "labor":  182.6,
+                        "overhead":  165.8,
+                        "m2_cost_reference_ars":  645000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2025-01",
+                        "label":  "Enero 2025",
+                        "indec_icc":  174.5,
+                        "camarco":  175.8,
+                        "materials":  164.2,
+                        "labor":  189.5,
+                        "overhead":  172,
+                        "m2_cost_reference_ars":  672000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2025-03",
+                        "label":  "Marzo 2025",
+                        "indec_icc":  186.2,
+                        "camarco":  187.9,
+                        "materials":  174.8,
+                        "labor":  203.1,
+                        "overhead":  183.4,
+                        "m2_cost_reference_ars":  717000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2025-06",
+                        "label":  "Junio 2025",
+                        "indec_icc":  204.8,
+                        "camarco":  206.4,
+                        "materials":  191.5,
+                        "labor":  224.2,
+                        "overhead":  201.7,
+                        "m2_cost_reference_ars":  788000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2025-09",
+                        "label":  "Septiembre 2025",
+                        "indec_icc":  222.3,
+                        "camarco":  224.1,
+                        "materials":  207.6,
+                        "labor":  243.8,
+                        "overhead":  219,
+                        "m2_cost_reference_ars":  855000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2025-12",
+                        "label":  "Diciembre 2025",
+                        "indec_icc":  239.6,
+                        "camarco":  241.8,
+                        "materials":  223.1,
+                        "labor":  263.5,
+                        "overhead":  236.4,
+                        "m2_cost_reference_ars":  922000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2026-01",
+                        "label":  "Enero 2026",
+                        "indec_icc":  246.8,
+                        "camarco":  249,
+                        "materials":  229.4,
+                        "labor":  271.8,
+                        "overhead":  243.5,
+                        "m2_cost_reference_ars":  950000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2026-04",
+                        "label":  "Abril 2026",
+                        "indec_icc":  261.4,
+                        "camarco":  263.8,
+                        "materials":  242,
+                        "labor":  289.4,
+                        "overhead":  258,
+                        "m2_cost_reference_ars":  1006000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    },
+                    {
+                        "period":  "2026-08",
+                        "label":  "Agosto 2026 (Actual)",
+                        "indec_icc":  282.5,
+                        "camarco":  285.2,
+                        "materials":  260.5,
+                        "labor":  314,
+                        "overhead":  279,
+                        "m2_cost_reference_ars":  1087000,
+                        "uocra_hourly":  {
+                                             "medio_oficial":  3810,
+                                             "ayudante":  3500,
+                                             "oficial_especializado":  4850,
+                                             "oficial":  4130
+                                         }
+                    }
+                ]
+}
